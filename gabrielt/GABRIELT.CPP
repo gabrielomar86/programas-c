@@ -88,7 +88,7 @@ float menor(){
 void op_mg()
  {
   int dri=DETECT,mod;
-    initgraph(&dri,&mod,"c:\\PROGRA~1\\GABRIELT\\BGI");
+    initgraph(&dri,&mod,"bgi");
  }
 
 

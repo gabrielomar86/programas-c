@@ -5,7 +5,7 @@
 #include <iostream.h>
 #include <string.h>
 #include <graphics.h>
-#include "\temp\lib\fase.h"
+#include "lib\fase.h"
 
 
 GRAFICOS g;

@@ -54,7 +54,7 @@ void GRAFICOS::open(int res)
 
 	/* Request auto-detection*/
 	GraphDriver = DETECT;
-	initgraph( &GraphDriver, &GraphMode,"c:\\temp\\bgi2");
+	initgraph( &GraphDriver, &GraphMode,"bgi2");
 
 	/* Read result of initialization*/
 	ErrorCode = graphresult();

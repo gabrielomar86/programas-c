@@ -12,7 +12,7 @@ int n;
 pila::pila()
 {
  dri=DETECT;
- initgraph(&dri,&con,"C:\\BORLANDC\\BGI");
+ initgraph(&dri,&con,"bgi");
  cab=new(struct nodo);
  cab=NULL;
 }

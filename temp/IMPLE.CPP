@@ -1,4 +1,4 @@
-#include "\temp\lib\fase.h"
+#include "lib\fase.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <dos.h>
@@ -21,18 +21,18 @@ int f=0,c=0;
 int matpos[12][8], fx = 0, fy = 0, contxy = 0;
 
 /*siguientes*/
-char path[12][150]={"\\temp\\imagenes\\ejemplo1.bmp",
-		    "\\temp\\imagenes\\ejemplo2.bmp",
-		    "\\temp\\imagenes\\ejemplo3.bmp",
-		    "\\temp\\imagenes\\ejemplo4.bmp",
-		    "\\temp\\imagenes\\ejemplo5.bmp",
-		    "\\temp\\imagenes\\ejemplo6.bmp",
-		    "\\temp\\imagenes\\ejemplo7.bmp",
-		    "\\temp\\imagenes\\ejemplo8.bmp",
-		    "\\temp\\imagenes\\ejemplo9.bmp",
-		    "\\temp\\imagenes\\ejemp.bmp",
-		    "\\temp\\imagenes\\ejempl.bmp",
-		    "\\temp\\imagenes\\ejemplo.bmp"};
+char path[12][150]={"imagenes\\ejemplo1.bmp",
+		    "imagenes\\ejemplo2.bmp",
+		    "imagenes\\ejemplo3.bmp",
+		    "imagenes\\ejemplo4.bmp",
+		    "imagenes\\ejemplo5.bmp",
+		    "imagenes\\ejemplo6.bmp",
+		    "imagenes\\ejemplo7.bmp",
+		    "imagenes\\ejemplo8.bmp",
+		    "imagenes\\ejemplo9.bmp",
+		    "imagenes\\ejemp.bmp",
+		    "imagenes\\ejempl.bmp",
+		    "imagenes\\ejemplo.bmp"};
 
 typedef char byte;
 typedef unsigned int word;
@@ -307,7 +307,7 @@ void GRAFICOS::open(int res)
 
 	/* Request auto-detection*/
 	GraphDriver = DETECT;
-	initgraph( &GraphDriver, &GraphMode,"\\temp\\bgi2");
+	initgraph( &GraphDriver, &GraphMode,"bgi2");
 
 	/* Read result of initialization*/
 	ErrorCode = graphresult();

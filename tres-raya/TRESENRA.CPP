@@ -187,7 +187,7 @@ void cruzcirc()
 void inimg()
 {
  int a=DETECT,b;
- initgraph(&a,&b,"c:\\PROGRA~1\\tresraya\\bgi");
+ initgraph(&a,&b,"bgi");
  cleardevice();
 }
 
