@@ -2,8 +2,6 @@
 
 Programas que hice en mi etapa de estudiante, cuando empezaba a programar (entre 2008 y 2010, aproximadamente). Están escritos en Borland C++ para MS-DOS y los conservo como recuerdo, con los errores propios de quien está aprendiendo.
 
-![Tres en raya](capturas/tres-raya.png)
-
 ## Programas
 
 | Programa | Qué hace |
@@ -13,6 +11,70 @@ Programas que hice en mi etapa de estudiante, cuando empezaba a programar (entre
 | `gabrielt/GABRIELT.EXE` | Calculadora estadística: tabla de frecuencias, media, mediana, moda, cuartiles, deciles y percentiles. |
 | `pila/EJEMPLO.EXE` | Dibuja una pila (estructura de datos) con sus nodos y flechas. |
 | `pila/PILA.EXE` | Pila en modo texto, con un menú para inicializar, ingresar y mostrar los elementos. |
+
+## Videos y código
+
+Las imágenes muestran solo las partes principales; el código completo está en cada carpeta.
+
+### Tres en raya
+
+El primer jugador usa círculos y el segundo, cruces.
+
+![Video de tres en raya](videos/tres-raya.gif)
+
+[Ver en MP4](videos/tres-raya.mp4) · [Código completo](tres-raya/)
+
+`main` y la parte que registra cada jugada:
+
+<img src="capturas/codigo-tres-raya.png" alt="Código principal de tres en raya" width="500">
+
+### Juego de pares
+
+Las letras se reparten al azar en cada partida y se pierde al llegar a 6 fallos. La tecla `a` muestra la solución en números.
+
+![Video de juego de pares](videos/pares.gif)
+
+[Ver en MP4](videos/pares.mp4) · [Código completo](temp/)
+
+`main` y la función que reparte los pares:
+
+<img src="capturas/codigo-pares.png" alt="Código principal de juego de pares" width="500">
+
+### Tabla de frecuencias
+
+Con 10 a 25 datos calcula la tabla y las medidas de tendencia central.
+
+![Video de tabla de frecuencias](videos/frecuencias.gif)
+
+[Ver en MP4](videos/frecuencias.mp4) · [Código completo](gabrielt/)
+
+`main` y el cálculo de las frecuencias:
+
+<img src="capturas/codigo-frecuencias.png" alt="Código principal de tabla de frecuencias" width="500">
+
+### Pila gráfica
+
+Cada número ingresado se dibuja como un nodo enlazado con el anterior.
+
+![Video de pila gráfica](videos/pila-grafica.gif)
+
+[Ver en MP4](videos/pila-grafica.mp4) · [Código completo](pila/)
+
+`main` y la función que dibuja la pila:
+
+<img src="capturas/codigo-pila-grafica.png" alt="Código principal de pila gráfica" width="500">
+
+### Pila en modo texto
+
+El último número en entrar es el primero en mostrarse.
+
+![Video de pila en modo texto](videos/pila-texto.gif)
+
+[Ver en MP4](videos/pila-texto.mp4) · [Código completo](pila/)
+
+`main`, el ingreso de datos y el menú:
+
+<img src="capturas/codigo-pila-texto.png" alt="Código principal de pila en modo texto" width="500">
 
 ## Cómo ejecutarlos
 
@@ -35,8 +97,6 @@ Para abrir otro programa, cambia la ruta por una de la tabla.
 - **Flechas:** moverse por el tablero.
 - **Enter:** marcar o destapar una casilla.
 - **Esc:** salir.
-
-![Juego de pares](capturas/pares.png)
 
 ## Sobre las carpetas `bgi`
 
